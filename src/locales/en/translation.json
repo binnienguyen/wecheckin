@@ -1,0 +1,34 @@
+{
+    "sidebar": {
+        "dashboard": "Dashboard",
+        "unitManagement": "Unit Management",
+        "userManagement": "User Management",
+        "wifiManagement": "Wifi Management",
+        "logout": "Logout",
+        "accountInfo": "Account Info",
+        "changePassword": "Change Password"
+    },
+    "common": {
+        "appName": "WeCheckin",
+        "welcome": "Welcome to We-Checkin",
+        "selectMenu": "Select a function from the left menu to get started."
+    },
+    "login": {
+        "subtitle": "Sign in to your account",
+        "email": "Email",
+        "emailPlaceholder": "Enter your email",
+        "invalidEmail": "Invalid email address",
+        "emailVerified": "Email verified",
+        "emailNotFound": "Email not found in system",
+        "password": "Password",
+        "passwordPlaceholder": "Enter your password",
+        "otp": "OTP Code",
+        "otpPlaceholder": "Enter OTP code",
+        "sendOtp": "Send OTP",
+        "otpSent": "OTP code has been sent to your email",
+        "otpSentBtn": "Sent",
+        "loginBtn": "Login",
+        "loginSuccess": "Login successful",
+        "changeEmail": "Change email"
+    }
+}

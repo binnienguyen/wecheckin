@@ -1,0 +1,34 @@
+{
+    "sidebar": {
+        "dashboard": "Dashboard",
+        "unitManagement": "Quản lý Đơn vị",
+        "userManagement": "Quản lý Người dùng",
+        "wifiManagement": "Quản lý Wifi",
+        "logout": "Đăng xuất",
+        "accountInfo": "Thông tin tài khoản",
+        "changePassword": "Đổi mật khẩu"
+    },
+    "common": {
+        "appName": "WeCheckin",
+        "welcome": "Chào mừng đến với We-Checkin",
+        "selectMenu": "Chọn một chức năng từ menu bên trái để bắt đầu."
+    },
+    "login": {
+        "subtitle": "Đăng nhập vào tài khoản của bạn",
+        "email": "Email",
+        "emailPlaceholder": "Nhập email của bạn",
+        "invalidEmail": "Email không hợp lệ",
+        "emailVerified": "Email đã được xác nhận",
+        "emailNotFound": "Email không tồn tại trong hệ thống",
+        "password": "Mật khẩu",
+        "passwordPlaceholder": "Nhập mật khẩu",
+        "otp": "Mã OTP",
+        "otpPlaceholder": "Nhập mã OTP",
+        "sendOtp": "Gửi OTP",
+        "otpSent": "Mã OTP đã được gửi đến email của bạn",
+        "otpSentBtn": "Đã gửi",
+        "loginBtn": "Đăng nhập",
+        "loginSuccess": "Đăng nhập thành công",
+        "changeEmail": "Đổi email khác"
+    }
+}
